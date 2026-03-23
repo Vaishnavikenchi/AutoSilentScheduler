@@ -64,7 +64,7 @@ public class MainActivity extends AppCompatActivity {
 
         // 3. Calendar Setup with Constraints (Blocks past dates)
         CalendarConstraints.Builder constraintsBuilder = new CalendarConstraints.Builder();
-        constraintsBuilder.setValidator(DateValidatorPointForward.now()); // Disables past dates
+        constraintsBuilder.setValidator(DateValidatorPointForward.now()); 
 
         MaterialDatePicker<Long> datePicker = MaterialDatePicker.Builder.datePicker()
                 .setTitleText("Select Schedule Date")
